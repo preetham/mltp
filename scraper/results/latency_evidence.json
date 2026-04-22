@@ -1,0 +1,34 @@
+{
+  "generated": "2026-04-22",
+  "target_url": "https://en.wikipedia.org/wiki/RSS",
+  "trials": {
+    "jwt_verify": 190,
+    "cache_hit": 20,
+    "cache_miss": 3
+  },
+  "jwt_verify_ms": {
+    "median": 0.0828,
+    "p95": 0.1179,
+    "p99": 0.2242,
+    "paper_claim": "~0.1ms",
+    "pass": true
+  },
+  "loopback_baseline_ms": 0.99,
+  "cache_miss_ms": {
+    "median": 435.0,
+    "all": [
+      435.0,
+      1225.9,
+      253.3
+    ],
+    "paper_claim": "~50-80ms (origin fetch, cache miss)",
+    "note": "includes real network + HTML parse; varies by site and network"
+  },
+  "cache_hit_ms": {
+    "median_wall": 1.58,
+    "p95_wall": 2.4,
+    "server_side_net": 0.59,
+    "paper_claim": "~2ms (total at edge, cache hit)",
+    "pass": true
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "generated": "2026-04-22T03:08:52Z",
+  "stack": {
+    "clearinghouse": "https://mltp-clearinghouse.fly.dev",
+    "edge_worker": "https://mltp-edge.code-3b6.workers.dev"
+  },
+  "note": "Recipe sites (AllRecipes, BBC Good Food, Serious Eats) blocked Fly.io datacenter IPs during e2e testing. Recipe category benchmarked locally \u2014 see benchmark_evidence.json.",
+  "sites": [
+    {
+      "id": "wikipedia_rss",
+      "label": "Wikipedia (RSS)",
+      "url": "https://en.wikipedia.org/wiki/RSS",
+      "category": "encyclopedia",
+      "html_bytes": 238490,
+      "mltp_bytes": 15156,
+      "size_reduction": "15.7x",
+      "cache_miss_ms": 378.5,
+      "cache_hit_ms": {
+        "all": [
+          346.5,
+          360.4,
+          339.8,
+          402.0,
+          373.7,
+          361.3,
+          367.4,
+          406.6,
+          394.8,
+          441.0
+        ],
+        "median": 370.6,
+        "p95": 441.0
+      }
+    },
+    {
+      "id": "wikipedia_llm",
+      "label": "Wikipedia (LLM)",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model",
+      "category": "encyclopedia",
+      "html_bytes": 669390,
+      "mltp_bytes": 52864,
+      "size_reduction": "12.7x",
+      "cache_miss_ms": 432.6,
+      "cache_hit_ms": {
+        "all": [
+          444.2,
+          455.5,
+          506.3,
+          433.3,
+          438.8,
+          452.0,
+          436.0,
+          487.1,
+          513.3,
+          442.2
+        ],
+        "median": 448.1,
+        "p95": 513.3
+      }
+    },
+    {
+      "id": "techcrunch",
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/04/21/spacex-is-working-with-cursor-and-has-an-option-to-buy-the-startup-for-60-billion/",
+      "category": "news",
+      "html_bytes": 228633,
+      "mltp_bytes": 5455,
+      "size_reduction": "41.9x",
+      "cache_miss_ms": 374.2,
+      "cache_hit_ms": {
+        "all": [
+          350.5,
+          347.7,
+          318.1,
+          320.2,
+          332.7,
+          331.3,
+          310.6,
+          343.9,
+          335.2,
+          325.0
+        ],
+        "median": 332.0,
+        "p95": 350.5
+      }
+    },
+    {
+      "id": "dailymail",
+      "label": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/lifestyle/article-15685913/professor-one-word-ai-students-essays.html",
+      "category": "news",
+      "html_bytes": 843203,
+      "mltp_bytes": 5915,
+      "size_reduction": "142.6x",
+      "cache_miss_ms": 317.4,
+      "cache_hit_ms": {
+        "all": [
+          324.0,
+          336.2,
+          317.0,
+          333.5,
+          310.2,
+          341.1,
+          328.5,
+          349.1,
+          337.6,
+          320.0
+        ],
+        "median": 331.0,
+        "p95": 349.1
+      }
+    },
+    {
+      "id": "stackoverflow",
+      "label": "Stack Overflow",
+      "url": "https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array",
+      "category": "developer_qa",
+      "html_bytes": 1157277,
+      "mltp_bytes": 46263,
+      "size_reduction": "25.0x",
+      "cache_miss_ms": 438.5,
+      "cache_hit_ms": {
+        "all": [
+          420.9,
+          438.7,
+          423.4,
+          537.2,
+          432.4,
+          437.5,
+          434.7,
+          423.9,
+          428.2,
+          497.5
+        ],
+        "median": 433.6,
+        "p95": 537.2
+      }
+    },
+    {
+      "id": "target",
+      "label": "Target",
+      "url": "https://www.target.com/p/apple-airpods-pro-2nd-generation/-/A-85978622",
+      "category": "ecommerce",
+      "html_bytes": 306455,
+      "mltp_bytes": 1773,
+      "size_reduction": "172.8x",
+      "cache_miss_ms": 328.7,
+      "cache_hit_ms": {
+        "all": [
+          376.9,
+          330.7,
+          333.3,
+          340.6,
+          327.8,
+          409.8,
+          309.8,
+          306.6,
+          324.4,
+          337.7
+        ],
+        "median": 332.0,
+        "p95": 409.8
+      }
+    }
+  ],
+  "cache_hit_distribution": {
+    "url": "https://en.wikipedia.org/wiki/RSS",
+    "n": 20,
+    "median_ms": 363.5,
+    "p95_ms": 457.41,
+    "p99_ms": 457.41,
+    "min_ms": 337.72,
+    "max_ms": 457.41,
+    "all_ms": [
+      340.5,
+      419.4,
+      379.5,
+      357.7,
+      364.9,
+      354.1,
+      345.4,
+      345.7,
+      337.7,
+      371.9,
+      411.0,
+      358.0,
+      457.4,
+      373.2,
+      442.3,
+      339.6,
+      369.2,
+      362.1,
+      358.9,
+      407.1
+    ]
+  }
+}

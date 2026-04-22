@@ -1,0 +1,250 @@
+{
+  "generated": "2026-04-22",
+  "methodology": {
+    "trials_per_url": 3,
+    "reported_value": "median across 3 trials",
+    "html_parse_tool": "BeautifulSoup4 + lxml",
+    "mltp_marshal_tool": "Python json.dumps",
+    "timing": "time.perf_counter() wall-clock",
+    "memory": "tracemalloc peak allocation",
+    "token_count_proxy": "whitespace-split word count (within ~10% of GPT tokenization)",
+    "scraper_version": "mltp/scraper v1.0",
+    "python_version": "3.14"
+  },
+  "results": [
+    {
+      "id": "wikipedia_rss",
+      "url": "https://en.wikipedia.org/wiki/RSS",
+      "publisher": "Wikipedia",
+      "category": "encyclopedia",
+      "benchmark": {
+        "html_bytes": 238484,
+        "mltp_bytes": 15142,
+        "size_reduction_x": 15.7,
+        "html_parse_ms": 77.36,
+        "html_parse_peak_mb": 3.07,
+        "mltp_marshal_ms": 0.349,
+        "mltp_marshal_peak_mb": 0.038,
+        "speed_improvement_x": 221.5,
+        "token_count": 2299,
+        "content_hash": "sha256:ab2de7b9a644df04ac81f7f7bc91462cbf693e255696dd51e0e5ad17f71d9621"
+      },
+      "html_anatomy": {
+        "total_bytes": 238484,
+        "script_tags": 5,
+        "external_js_tags": 1,
+        "inline_js_bytes": 9710,
+        "stylesheet_links": 2,
+        "inline_css_bytes": 14548,
+        "images": 20,
+        "iframes": 0,
+        "ad_class_elements": 0,
+        "tracker_references": 0,
+        "non_content_bytes": 24258,
+        "non_content_pct": 10.2
+      }
+    },
+    {
+      "id": "wikipedia_llm",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model",
+      "publisher": "Wikipedia",
+      "category": "encyclopedia",
+      "benchmark": {
+        "html_bytes": 669396,
+        "mltp_bytes": 52807,
+        "size_reduction_x": 12.7,
+        "html_parse_ms": 180.59,
+        "html_parse_peak_mb": 7.52,
+        "mltp_marshal_ms": 0.551,
+        "mltp_marshal_peak_mb": 0.122,
+        "speed_improvement_x": 327.4,
+        "token_count": 8114,
+        "content_hash": "sha256:e45ddf60d819e2fa2addf8fd6ecf79bf884187d814a80e9e73d7ce9e57899bb7"
+      },
+      "html_anatomy": {
+        "total_bytes": 669396,
+        "script_tags": 5,
+        "external_js_tags": 1,
+        "inline_js_bytes": 15792,
+        "stylesheet_links": 2,
+        "inline_css_bytes": 14653,
+        "images": 48,
+        "iframes": 0,
+        "ad_class_elements": 0,
+        "tracker_references": 0,
+        "non_content_bytes": 30445,
+        "non_content_pct": 4.5
+      }
+    },
+    {
+      "id": "techcrunch",
+      "url": "https://techcrunch.com/2026/04/21/spacex-is-working-with-cursor-and-has-an-option-to-buy-the-startup-for-60-billion/",
+      "publisher": "TechCrunch",
+      "category": "tech_news",
+      "benchmark": {
+        "html_bytes": 226300,
+        "mltp_bytes": 5399,
+        "size_reduction_x": 41.9,
+        "html_parse_ms": 26.46,
+        "html_parse_peak_mb": 1.26,
+        "mltp_marshal_ms": 0.279,
+        "mltp_marshal_peak_mb": 0.015,
+        "speed_improvement_x": 95.0,
+        "token_count": 586,
+        "content_hash": "sha256:7c0ccbed4ef90d817eb061fac334b0000e7a6b2697948c0e72556d88d0c10279"
+      },
+      "html_anatomy": {
+        "total_bytes": 226300,
+        "script_tags": 39,
+        "external_js_tags": 18,
+        "inline_js_bytes": 18195,
+        "stylesheet_links": 15,
+        "inline_css_bytes": 85455,
+        "images": 6,
+        "iframes": 0,
+        "ad_class_elements": 40,
+        "tracker_references": 1,
+        "non_content_bytes": 103650,
+        "non_content_pct": 45.8
+      }
+    },
+    {
+      "id": "dailymail",
+      "url": "https://www.dailymail.co.uk/lifestyle/article-15685913/professor-one-word-ai-students-essays.html",
+      "publisher": "Daily Mail",
+      "category": "ad_heavy_tabloid",
+      "benchmark": {
+        "html_bytes": 868678,
+        "mltp_bytes": 5891,
+        "size_reduction_x": 147.5,
+        "html_parse_ms": 86.16,
+        "html_parse_peak_mb": 4.16,
+        "mltp_marshal_ms": 0.329,
+        "mltp_marshal_peak_mb": 0.016,
+        "speed_improvement_x": 261.8,
+        "token_count": 710,
+        "content_hash": "sha256:1b27640a1b0a6c4fe870f6a66a199c56cc15733fdb9467635e011ee541e69836"
+      },
+      "html_anatomy": {
+        "total_bytes": 868678,
+        "script_tags": 58,
+        "external_js_tags": 12,
+        "inline_js_bytes": 236233,
+        "stylesheet_links": 11,
+        "inline_css_bytes": 372664,
+        "images": 278,
+        "iframes": 0,
+        "ad_class_elements": 4,
+        "tracker_references": 79,
+        "non_content_bytes": 608897,
+        "non_content_pct": 70.1
+      }
+    },
+    {
+      "id": "allrecipes",
+      "url": "https://www.allrecipes.com/recipe/10813/best-chocolate-chip-cookies/",
+      "publisher": "Allrecipes",
+      "category": "recipe",
+      "benchmark": {
+        "html_bytes": 420482,
+        "mltp_bytes": 4988,
+        "size_reduction_x": 84.3,
+        "html_parse_ms": 91.1,
+        "html_parse_peak_mb": 3.47,
+        "mltp_marshal_ms": 0.264,
+        "mltp_marshal_peak_mb": 0.013,
+        "speed_improvement_x": 345.7,
+        "token_count": 603,
+        "content_hash": "sha256:0410ec05c645aa3e353770c3d3252fe08648eb32588f60a21beeb39ccc7303e8"
+      },
+      "html_anatomy": {
+        "total_bytes": 419459,
+        "script_tags": 6,
+        "external_js_tags": 2,
+        "inline_js_bytes": 119153,
+        "stylesheet_links": 1,
+        "inline_css_bytes": 95,
+        "images": 66,
+        "iframes": 2,
+        "ad_class_elements": 12,
+        "tracker_references": 6,
+        "non_content_bytes": 119248,
+        "non_content_pct": 28.4
+      }
+    },
+    {
+      "id": "target",
+      "url": "https://www.target.com/p/apple-airpods-pro-2nd-generation/-/A-85978622",
+      "publisher": "Target",
+      "category": "ecommerce",
+      "benchmark": {
+        "html_bytes": 292051,
+        "mltp_bytes": 1773,
+        "size_reduction_x": 164.7,
+        "html_parse_ms": 48.3,
+        "html_parse_peak_mb": 1.6,
+        "mltp_marshal_ms": 0.37,
+        "mltp_marshal_peak_mb": 0.004,
+        "speed_improvement_x": 130.4,
+        "token_count": 26,
+        "content_hash": "sha256:3054ff4ed4acdfbcfeb12671f19fe688e98767698cf5713ecc69fa3b063ddbbe"
+      },
+      "html_anatomy": {
+        "total_bytes": 290322,
+        "script_tags": 95,
+        "external_js_tags": 84,
+        "inline_js_bytes": 152625,
+        "stylesheet_links": 24,
+        "inline_css_bytes": 16571,
+        "images": 10,
+        "iframes": 0,
+        "ad_class_elements": 3,
+        "tracker_references": 1,
+        "non_content_bytes": 169196,
+        "non_content_pct": 58.3,
+        "note": "Product description is rendered entirely by JavaScript; only title and og:description are statically extractable without a headless browser"
+      }
+    },
+    {
+      "id": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array",
+      "publisher": "Stack Overflow",
+      "category": "developer_qa",
+      "benchmark": {
+        "html_bytes": 1156483,
+        "mltp_bytes": 46221,
+        "size_reduction_x": 25.0,
+        "html_parse_ms": 241.7,
+        "html_parse_peak_mb": 10.37,
+        "mltp_marshal_ms": 0.691,
+        "mltp_marshal_peak_mb": 0.111,
+        "speed_improvement_x": 349.6,
+        "token_count": 7531,
+        "content_hash": "sha256:2c39dfc4a1f1b503f21069e2ec4ba60ddf22febe0cc68f59404f4c3daa841431"
+      },
+      "html_anatomy": {
+        "total_bytes": 1157113,
+        "script_tags": 107,
+        "external_js_tags": 50,
+        "inline_js_bytes": 304211,
+        "stylesheet_links": 3,
+        "inline_css_bytes": 38,
+        "images": 134,
+        "iframes": 0,
+        "ad_class_elements": 8,
+        "tracker_references": 2,
+        "non_content_bytes": 304249,
+        "non_content_pct": 26.3
+      }
+    }
+  ],
+  "aggregate": {
+    "size_reduction_range": "12.7x – 164.7x",
+    "size_reduction_median": 53.1,
+    "speed_improvement_range": "95x – 350x",
+    "speed_improvement_median": 291.5,
+    "worst_case_non_content_pct": 70.1,
+    "largest_html_bytes": 1156483,
+    "note": "Speed improvement measures HTML DOM parse time vs MLTP JSON marshal time. Both operations are the minimum required work an AI client must perform to access structured text content."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "mltp_version": "1.0",
+  "meta": {
+    "id": "urn:mltp:target.com:/p/apple-airpods-pro-2nd-generation/-/A-85978622",
+    "canonical_url": "https://www.target.com/p/apple-airpods-pro-2nd-generation/-/A-85978622",
+    "publisher": {
+      "name": "target.com",
+      "domain": "target.com",
+      "publisher_id": "urn:mltp:pub:target.com"
+    },
+    "content_type": "product",
+    "schema_type": "Product",
+    "language": "en",
+    "published_at": "",
+    "updated_at": "",
+    "token_count": 26,
+    "content_hash": "sha256:3054ff4ed4acdfbcfeb12671f19fe688e98767698cf5713ecc69fa3b063ddbbe"
+  },
+  "licensing": {
+    "tier": "basic",
+    "usage_rights": [
+      "rag",
+      "search_index",
+      "summarization"
+    ],
+    "restricted_rights": [
+      "training",
+      "fine_tuning"
+    ],
+    "attribution_required": true,
+    "attribution_template": "Source: target.com (https://www.target.com/p/apple-airpods-pro-2nd-generation/-/A-85978622)"
+  },
+  "content": {
+    "title": "Apple AirPods Pro 2 Wireless Earbuds with Active Noise Cancellation",
+    "authors": [],
+    "sections": [
+      {
+        "type": "lede",
+        "text": "Read reviews and buy Apple AirPods Pro 2 Wireless Earbuds with Active Noise Cancellation at Target. Choose from contactless Same Day Delivery, Drive Up and more.",
+        "paragraphs": []
+      }
+    ],
+    "entities": [
+      {
+        "name": "Apple",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Pro",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Wireless Earbuds",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Active Noise Cancellation",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Read",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Target",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Choose",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Same Day Delivery",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Drive Up",
+        "type": "Concept",
+        "wikidata": ""
+      }
+    ],
+    "topics": [
+      "apple airpods pro 2 wireless earbuds with active noise cancellation"
+    ]
+  }
+}

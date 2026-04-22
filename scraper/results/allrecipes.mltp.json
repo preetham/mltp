@@ -1,0 +1,102 @@
+{
+  "mltp_version": "1.0",
+  "meta": {
+    "id": "urn:mltp:allrecipes.com:/recipe/10813/best-chocolate-chip-cookies",
+    "canonical_url": "https://www.allrecipes.com/recipe/10813/best-chocolate-chip-cookies/",
+    "publisher": {
+      "name": "allrecipes.com",
+      "domain": "allrecipes.com",
+      "publisher_id": "urn:mltp:pub:allrecipes.com"
+    },
+    "content_type": "recipe",
+    "schema_type": "Recipe",
+    "language": "en",
+    "published_at": "",
+    "updated_at": "",
+    "token_count": 603,
+    "content_hash": "sha256:0410ec05c645aa3e353770c3d3252fe08648eb32588f60a21beeb39ccc7303e8"
+  },
+  "licensing": {
+    "tier": "basic",
+    "usage_rights": [
+      "rag",
+      "search_index",
+      "summarization"
+    ],
+    "restricted_rights": [
+      "training",
+      "fine_tuning"
+    ],
+    "attribution_required": true,
+    "attribution_template": "Source: allrecipes.com (https://www.allrecipes.com/recipe/10813/best-chocolate-chip-cookies/)"
+  },
+  "content": {
+    "title": "Best Chocolate Chip Cookies",
+    "authors": [
+      {
+        "name": "https://www.facebook.com/allrecipes",
+        "role": "author"
+      }
+    ],
+    "sections": [
+      {
+        "type": "lede",
+        "text": "This chocolate chip cookie recipe makes dozens of delicious cookies with crisp edges and chewy middles loaded with chocolate chips.",
+        "paragraphs": []
+      },
+      {
+        "type": "body",
+        "text": "",
+        "paragraphs": [
+          "This chocolate chip cookie recipe makes dozens of cookies with crisp edges, chewy centers, and melty chocolate chips. It is truly the best! With more than 14,000 rave reviews from the Allrecipes community, this top-rated chocolate chip cookie recipe will quickly become your go-to for every occasion.",
+          "These are the kitchen staples you'll need to make the best chocolate chip cookies of your life:",
+          "Bake in a preheated 350 degrees F (175 degrees C) oven — the chocolate chip cookies should be perfectly baked in about 10 minutes. The edges should be golden brown and the cookies should be mostly set (they'll continue to set as the cool).",
+          "“Everyone needs a good chocolate chip cookie recipe,” says culinary producer Nicole McLaughlin (a.k.a. NicoleMcMom ). Here are a few of her expert tips and tricks for making perfect chocolate chip cookies every time:",
+          "Store the cooled chocolate chip cookies in an airtight container at room temperature for up to a week. If you want to go the extra mile, throw a piece of white bread into the container — it'll absorb the dry air and keep the cookies soft for longer.",
+          "Learn more : How to Store Cookies So They Stay Fresh",
+          "Yes! You can freeze baked chocolate chip cookies and chocolate chip cookie dough.",
+          "Learn more : How to Freeze Cookies and Cookie Dough for Easy Baking",
+          "\"My go-to recipe,\" says Andrea Howard . \"I sometimes add oatmeal, nuts, raisins, etc. but they are also fantastic without. Crunchy and chewy in every bite!\"",
+          "\"This is hands down the best chocolate chip cookie recipe!\" raves Baybos the baker man. \"So good that we want to quadruple the recipe and freeze a few batches.\"",
+          "\"I decided to give this recipe a try,\" says another reviewer. \"I have been making chocolate chip cookies for my family for years and this recipe turned out to be the best for cookies ever! I usually add about 2 and a half cups of chocolate chips because it gives it that gooey, chocolatey taste that I think chocolate chip cookies need.\"",
+          "This recipe was developed at its original yield. Ingredient amounts are automatically adjusted, but cooking times and steps remain unchanged. Note that not all recipes scale perfectly. Original recipe (1X) yields 48 servings",
+          "Gather your ingredients, making sure your butter is softened, and your eggs are room temperature.",
+          "Preheat the oven to 350 degrees F (175 degrees C). Beat butter, white sugar, and brown sugar together in a large bowl with an electric mixer until smooth and creamy.",
+          "Beat in eggs, one at a time, then stir in vanilla.",
+          "Dissolve baking soda in hot water; add to batter along with salt and mix until combined.",
+          "Stir in flour, chocolate chips, and walnuts until a soft dough forms.",
+          "Drop rounded spoonfuls of cookie dough 2 inches apart onto ungreased baking sheets.",
+          "Bake in the preheated oven until edges are lightly browned, about 10 minutes.",
+          "Cool on the baking sheets briefly before transferring to a wire rack to cool completely.",
+          "Store in an airtight container or serve immediately and enjoy!",
+          "* Percent Daily Values are based on a 2,000 calorie diet. Your daily values may be higher or lower depending on your calorie needs.",
+          "** Nutrient information is not available for all ingredients. Amount is based on available nutrient data.",
+          "(-) Information is not currently available for this nutrient. If you are following a medically restrictive diet, please consult your doctor or registered dietitian before preparing this recipe for personal consumption."
+        ]
+      }
+    ],
+    "entities": [
+      {
+        "name": "Best Chocolate Chip",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Cookies This",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "With",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Allrecipes",
+        "type": "Concept",
+        "wikidata": ""
+      }
+    ],
+    "topics": []
+  }
+}

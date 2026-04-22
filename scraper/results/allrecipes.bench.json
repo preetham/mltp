@@ -1,0 +1,19 @@
+{
+  "url": "https://www.allrecipes.com/recipe/10813/best-chocolate-chip-cookies/",
+  "trials": 3,
+  "html_bytes": 420482,
+  "html_parse_ms": 91.1,
+  "html_parse_mb": 3.47,
+  "mltp_bytes": 4988,
+  "mltp_marshal_ms": 0.264,
+  "mltp_marshal_mb": 0.013,
+  "size_reduction": 84.3,
+  "speed_improvement": 345.7,
+  "title": "Best Chocolate Chip Cookies",
+  "section_count": 2,
+  "token_count": 603,
+  "content_hash": "sha256:0410ec05c645aa3e353770c3d3252fe08648eb32588f60a21beeb39ccc7303e8",
+  "author_count": 1,
+  "entity_count": 4,
+  "topics": []
+}

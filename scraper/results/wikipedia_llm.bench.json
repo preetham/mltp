@@ -1,0 +1,19 @@
+{
+  "url": "https://en.wikipedia.org/wiki/Large_language_model",
+  "trials": 3,
+  "html_bytes": 669396,
+  "html_parse_ms": 180.59,
+  "html_parse_mb": 7.52,
+  "mltp_bytes": 52807,
+  "mltp_marshal_ms": 0.551,
+  "mltp_marshal_mb": 0.122,
+  "size_reduction": 12.7,
+  "speed_improvement": 327.4,
+  "title": "Large language model",
+  "section_count": 2,
+  "token_count": 8114,
+  "content_hash": "sha256:e45ddf60d819e2fa2addf8fd6ecf79bf884187d814a80e9e73d7ce9e57899bb7",
+  "author_count": 0,
+  "entity_count": 6,
+  "topics": []
+}

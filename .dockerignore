@@ -1,0 +1,12 @@
+# flyctl launch added from clearinghouse/.venv/.gitignore
+# Created by venv; see https://docs.python.org/3/library/venv.html
+clearinghouse/.venv/**/*
+
+# flyctl launch added from demo-publisher/.venv/.gitignore
+# Created by venv; see https://docs.python.org/3/library/venv.html
+demo-publisher/.venv/**/*
+
+# flyctl launch added from scraper/.venv/.gitignore
+# Created by venv; see https://docs.python.org/3/library/venv.html
+scraper/.venv/**/*
+fly.toml

@@ -1,0 +1,19 @@
+{
+  "url": "https://en.wikipedia.org/wiki/RSS",
+  "trials": 3,
+  "html_bytes": 238484,
+  "html_parse_ms": 77.36,
+  "html_parse_mb": 3.07,
+  "mltp_bytes": 15142,
+  "mltp_marshal_ms": 0.349,
+  "mltp_marshal_mb": 0.038,
+  "size_reduction": 15.7,
+  "speed_improvement": 221.5,
+  "title": "RSS",
+  "section_count": 2,
+  "token_count": 2299,
+  "content_hash": "sha256:ab2de7b9a644df04ac81f7f7bc91462cbf693e255696dd51e0e5ad17f71d9621",
+  "author_count": 1,
+  "entity_count": 5,
+  "topics": []
+}

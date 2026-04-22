@@ -1,0 +1,21 @@
+{
+  "url": "https://www.target.com/p/apple-airpods-pro-2nd-generation/-/A-85978622",
+  "trials": 3,
+  "html_bytes": 292051,
+  "html_parse_ms": 48.3,
+  "html_parse_mb": 1.6,
+  "mltp_bytes": 1773,
+  "mltp_marshal_ms": 0.37,
+  "mltp_marshal_mb": 0.004,
+  "size_reduction": 164.7,
+  "speed_improvement": 130.4,
+  "title": "Apple AirPods Pro 2 Wireless Earbuds with Active Noise Cancellation",
+  "section_count": 1,
+  "token_count": 26,
+  "content_hash": "sha256:3054ff4ed4acdfbcfeb12671f19fe688e98767698cf5713ecc69fa3b063ddbbe",
+  "author_count": 0,
+  "entity_count": 9,
+  "topics": [
+    "apple airpods pro 2 wireless earbuds with active noise cancellation"
+  ]
+}

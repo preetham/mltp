@@ -1,0 +1,19 @@
+{
+  "url": "https://techcrunch.com/2026/04/21/spacex-is-working-with-cursor-and-has-an-option-to-buy-the-startup-for-60-billion/",
+  "trials": 3,
+  "html_bytes": 226300,
+  "html_parse_ms": 26.46,
+  "html_parse_mb": 1.26,
+  "mltp_bytes": 5399,
+  "mltp_marshal_ms": 0.279,
+  "mltp_marshal_mb": 0.015,
+  "size_reduction": 41.9,
+  "speed_improvement": 95.0,
+  "title": "SpaceX is working with Cursor and has an option to buy the startup for $60 billion",
+  "section_count": 2,
+  "token_count": 586,
+  "content_hash": "sha256:7c0ccbed4ef90d817eb061fac334b0000e7a6b2697948c0e72556d88d0c10279",
+  "author_count": 1,
+  "entity_count": 7,
+  "topics": []
+}

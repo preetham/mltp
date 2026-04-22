@@ -1,0 +1,122 @@
+{
+  "mltp_version": "1.0",
+  "meta": {
+    "id": "urn:mltp:dailymail.co.uk:/lifestyle/article-15685913/professor-one-word-ai-students-essays.html",
+    "canonical_url": "https://www.dailymail.co.uk/lifestyle/article-15685913/professor-one-word-ai-students-essays.html",
+    "publisher": {
+      "name": "dailymail.co.uk",
+      "domain": "dailymail.co.uk",
+      "publisher_id": "urn:mltp:pub:dailymail.co.uk"
+    },
+    "content_type": "article",
+    "schema_type": "WebPage",
+    "language": "en",
+    "published_at": "2026-03-27T19:31:09+0000",
+    "updated_at": "2026-03-27T19:31:09+0000",
+    "token_count": 710,
+    "content_hash": "sha256:1b27640a1b0a6c4fe870f6a66a199c56cc15733fdb9467635e011ee541e69836"
+  },
+  "licensing": {
+    "tier": "basic",
+    "usage_rights": [
+      "rag",
+      "search_index",
+      "summarization"
+    ],
+    "restricted_rights": [
+      "training",
+      "fine_tuning"
+    ],
+    "attribution_required": true,
+    "attribution_template": "Source: dailymail.co.uk (https://www.dailymail.co.uk/lifestyle/article-15685913/professor-one-word-ai-students-essays.html)"
+  },
+  "content": {
+    "title": "College professor shares the one word that proves students used AI in their essays",
+    "authors": [
+      {
+        "name": "Cydney Yeates",
+        "role": "author"
+      }
+    ],
+    "sections": [
+      {
+        "type": "lede",
+        "text": "A professor has sparked outrage after claiming there's one word that proves a student has used artificial intelligence in their work.",
+        "paragraphs": []
+      },
+      {
+        "type": "body",
+        "text": "",
+        "paragraphs": [
+          "Matt Prince, who teaches influencer marketing and personal branding at Chapman University's School of Communication, ignited backlash when he said the inclusion of the word 'moreover' is a sign that a student's work is inauthentic.",
+          "Speaking in a TikTok video shared to his profile, Prince sensationally claimed that if students use it, there is a '99.9 percent chance AI has written it.'",
+          "He went on to add: 'I have never heard a 20-year-old use the word moreover in their life, but I've seen the word moreover show up in a bunch of submissions this semester.'",
+          "Prince concluded his video by urging students to read through their work before submitting it to make sure it sounds like something they would write.",
+          "'I love AI but make sure you're using it to help you and aid you in your process of thinking and not replacing it,' he added.",
+          "Prince's comments immediately drew backlash from social media users who questioned whether they could get penalized just for having a strong vocabulary.",
+          "One argued: 'Moreover is such a basic transition word. I knew that one in junior high!'",
+          "Professor Matt Prince has claimed the word 'moreover' proves a student has used AI in essays",
+          "His claim has ignited backlash, with many wondering why they would get penalized for having a strong vocabulary (stock image)",
+          "'Moreover, thus, furthermore, in accordance and therefore are in my vocabulary though,' said another.",
+          "A third commented: 'The bar is in hell if students can't use the word moreover in a college paper.",
+          "'Are they now supposed to write papers like they're sending text messages/chatting on the phone?'",
+          "'I've been using the word moreover since learning how to write an essay in school... not a good way to tell if something is AI,' added another.",
+          "Last year, it was widely reported that em dashes were a signal of AI-generated text.",
+          "'We — and ChatGPT — have a soft spot for the em dash,' an OpenAI employee told the Washington Post at the time.",
+          "'We're continuing to improve ChatGPT's writing abilities to this end.'",
+          "Earlier this month, a survey by Higher Education Policy Institute revealed that nearly all students now use artificial intelligence in assessments, although some admit it makes them 'lazy' and 'think less.'",
+          "Should professors judge authenticity based on vocabulary, or does this discourage academic growth?",
+          "'I love AI but make sure you're using it to help you and aid you in your process of thinking and not replacing it,' Prince, seen here, said",
+          "Nearly all students now use artificial intelligence in assessments, according to a recent poll (stock image)",
+          "The poll of 1,000 undergraduates found 95 percent admitted to using AI tools such as ChatGPT when completing work.",
+          "In addition, 12 percent said they even use AI to generate text for submission – up from eight percent in 2025 and three percent in 2024.",
+          "And while almost 49 percent said AI has improved their student experience, 16 percent felt it had made it worse.",
+          "Many said it was impacting on their skills and learning, with one respondent complaining: 'It is making us all lazy.'",
+          "The comments below have not been moderated.",
+          "The views expressed in the contents above are those of our users and do not necessarily reflect the views of MailOnline.",
+          "By posting your comment you agree to our house rules .",
+          "Do you want to automatically post your MailOnline comments to your Facebook Timeline?",
+          "Your comment will be posted to MailOnline as usual.",
+          "Do you want to automatically post your MailOnline comments to your Facebook Timeline?",
+          "Your comment will be posted to MailOnline as usual",
+          "We will automatically post your comment and a link to the news story to your Facebook timeline at the same time it is posted on MailOnline. To do this we will link your MailOnline account with your Facebook account. We’ll ask you to confirm this for your first post to Facebook.",
+          "You can choose on each post whether you would like it to be posted to Facebook. Your details from Facebook will be used to provide you with tailored content, marketing and ads in line with our Privacy Policy ."
+        ]
+      }
+    ],
+    "entities": [
+      {
+        "name": "College",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Matt Prince",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Chapman University",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "School",
+        "type": "Concept",
+        "wikidata": ""
+      },
+      {
+        "name": "Communication",
+        "type": "Concept",
+        "wikidata": ""
+      }
+    ],
+    "topics": [
+      "dailymail",
+      "lifestyle",
+      "ai",
+      "chatgpt",
+      "lifestyle"
+    ]
+  }
+}

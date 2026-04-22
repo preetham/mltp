@@ -1,0 +1,25 @@
+{
+  "url": "https://www.dailymail.co.uk/lifestyle/article-15685913/professor-one-word-ai-students-essays.html",
+  "trials": 3,
+  "html_bytes": 868678,
+  "html_parse_ms": 86.16,
+  "html_parse_mb": 4.16,
+  "mltp_bytes": 5891,
+  "mltp_marshal_ms": 0.329,
+  "mltp_marshal_mb": 0.016,
+  "size_reduction": 147.5,
+  "speed_improvement": 261.8,
+  "title": "College professor shares the one word that proves students used AI in their essays",
+  "section_count": 2,
+  "token_count": 710,
+  "content_hash": "sha256:1b27640a1b0a6c4fe870f6a66a199c56cc15733fdb9467635e011ee541e69836",
+  "author_count": 1,
+  "entity_count": 5,
+  "topics": [
+    "dailymail",
+    "lifestyle",
+    "ai",
+    "chatgpt",
+    "lifestyle"
+  ]
+}

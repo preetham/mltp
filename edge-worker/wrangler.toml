@@ -1,0 +1,11 @@
+name = "mltp-edge"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# Set production values via:
+#   wrangler secret put CLEARINGHOUSE_URL
+#   wrangler secret put DEMO_PUBLISHER_URL
+# For local dev, create a .dev.vars file:
+#   CLEARINGHOUSE_URL=http://localhost:8080
+#   DEMO_PUBLISHER_URL=http://localhost:8081
